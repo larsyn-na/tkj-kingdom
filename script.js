@@ -1,5 +1,5 @@
-const SUPABASE_URL = "https://exdythbqyhgmrlrjdnzx.supabase.co";
-const SUPABASE_ANON_KEY = "sb_publishable_-WMz41eT2XffDLkl6gV-EQ_sjy1vj7d";
+const SUPABASE_URL = "https://rswoxemnvmcgepvrndxy.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_wmDdUJeVC-If-MF0TwT4EQ_AXIVZTJ2";
 
 const defaultMaterials = [
   {
