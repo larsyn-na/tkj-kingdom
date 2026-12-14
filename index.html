@@ -1,334 +1,65 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TKJ Kingdom | Ocean Adventure</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TKJ Kingdom | Jelajah Dunia Jaringan</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header class="navbar">
-        <div class="logo">🌺 TKJ KINGDOM</div>
-        <button class="home-button" onclick="showPage('home')">
-            Home
-        </button>
-    </header>
+<header class="hero">
+  <div class="hero-content">
+    <p class="tagline">WELCOME TO</p>
+    <h1>TKJ KINGDOM</h1>
+    <p>Jelajahi dunia teknologi dan jaringan komputer!</p>
+    <button onclick="showPage('home')">Mulai Petualangan</button>
+  </div>
+  <div class="island">🌴 🏝️ 🌊</div>
+</header>
 
-    <main>
+<nav>
+  <button onclick="showPage('home')">Beranda</button>
+  <button onclick="showPage('materi1')">Perangkat Jaringan</button>
+  <button onclick="showPage('materi2')">OSI Layer</button>
+  <button onclick="showPage('materi3')">IP Address</button>
+</nav>
 
-        <!-- HALAMAN UTAMA -->
-        <section id="home" class="page active">
-            <div class="hero">
-                <div class="hero-content">
-                    <p class="subtitle">WELCOME TO THE OCEAN</p>
-                    <h1>TKJ KINGDOM</h1>
-                    <h2>Explore The World of Technology</h2>
-                    <p>
-                        Selamat datang di dunia pembelajaran TKJ.
-                        Jelajahi lautan ilmu teknologi, pelajari
-                        jaringan komputer, dan temukan pengetahuan baru!
-                    </p>
+<main>
+  <section id="home" class="page active">
+    <div class="welcome-card">
+      <div class="character">🌺</div>
+      <h2>Halo, Penjelajah!</h2>
+      <p>
+        Selamat datang di TKJ Kingdom. Di sini kamu akan
+        mempelajari dasar-dasar Teknik Komputer dan Jaringan
+        dengan cara yang menyenangkan.
+      </p>
+      <p>Pilih salah satu materi untuk memulai petualanganmu!</p>
+    </div>
+  </section>
 
-                    <button class="main-button"
-                        onclick="showPage('materi1')">
-                        MULAI PETUALANGAN →
-                    </button>
-                </div>
-            </div>
+  <section id="materi1" class="page">
+    <h2>🌐 Perangkat Jaringan Komputer</h2>
+    <div id="content1" class="material-card"></div>
+  </section>
 
-            <div class="intro">
-                <h2>🌊 PILIH PETUALANGANMU</h2>
-                <p>
-                    Tiga materi menarik untuk menjelajahi dunia TKJ.
-                </p>
+  <section id="materi2" class="page">
+    <h2>📡 OSI Layer</h2>
+    <div id="content2" class="material-card"></div>
+  </section>
 
-                <div class="cards">
-                    <div class="card">
-                        <div class="card-icon">🌐</div>
-                        <h3>OSI LAYER</h3>
-                        <p>Mengenal 7 lapisan jaringan komputer.</p>
-                        <button onclick="showPage('materi1')">
-                            Pelajari →
-                        </button>
-                    </div>
+  <section id="materi3" class="page">
+    <h2>💻 IP Address</h2>
+    <div id="content3" class="material-card"></div>
+  </section>
+</main>
 
-                    <div class="card">
-                        <div class="card-icon">🔌</div>
-                        <h3>JARINGAN LAN</h3>
-                        <p>Mengenal jaringan lokal dan kabel UTP.</p>
-                        <button onclick="showPage('materi2')">
-                            Pelajari →
-                        </button>
-                    </div>
+<footer>
+  <p>© 2026 TKJ Kingdom | Belajar, Jelajah, dan Berkembang</p>
+</footer>
 
-                    <div class="card">
-                        <div class="card-icon">📡</div>
-                        <h3>MIKROTIK</h3>
-                        <p>Mempelajari dasar konfigurasi MikroTik.</p>
-                        <button onclick="showPage('materi3')">
-                            Pelajari →
-                        </button>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-
-        <!-- MATERI 1: OSI LAYER -->
-        <section id="materi1" class="page">
-            <div class="material">
-                <p class="subtitle">ADVENTURE 01</p>
-                <h1>🌐 OSI LAYER</h1>
-                <p class="description">
-                    Mengenal tujuh lapisan dalam komunikasi jaringan komputer.
-                </p>
-
-                <div class="content-box">
-                    <h2>Apa Itu OSI Layer?</h2>
-                    <p>
-                        OSI (Open Systems Interconnection) adalah model
-                        referensi yang menjelaskan bagaimana data
-                        dikirim dan diterima melalui jaringan komputer.
-                        OSI Layer terdiri dari tujuh lapisan.
-                    </p>
-
-                    <div class="layer-list">
-                        <div class="layer">
-                            <b>7. Application</b>
-                            <p>Menyediakan layanan jaringan untuk aplikasi pengguna.</p>
-                        </div>
-
-                        <div class="layer">
-                            <b>6. Presentation</b>
-                            <p>Mengatur format, enkripsi, dan penerjemahan data.</p>
-                        </div>
-
-                        <div class="layer">
-                            <b>5. Session</b>
-                            <p>Mengatur dan mengelola sesi komunikasi.</p>
-                        </div>
-
-                        <div class="layer">
-                            <b>4. Transport</b>
-                            <p>Mengatur pengiriman data dari sumber ke tujuan.</p>
-                        </div>
-
-                        <div class="layer">
-                            <b>3. Network</b>
-                            <p>Mengatur alamat IP dan menentukan jalur data.</p>
-                        </div>
-
-                        <div class="layer">
-                            <b>2. Data Link</b>
-                            <p>Mengatur pengiriman data menggunakan frame dan alamat MAC.</p>
-                        </div>
-
-                        <div class="layer">
-                            <b>1. Physical</b>
-                            <p>Mengirimkan bit melalui media fisik jaringan.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="content-box">
-                    <h2>Fungsi OSI Layer</h2>
-                    <ul>
-                        <li>Mempermudah proses komunikasi jaringan.</li>
-                        <li>Membantu memahami cara kerja jaringan.</li>
-                        <li>Mempermudah identifikasi masalah jaringan.</li>
-                        <li>Menjadi standar komunikasi antarperangkat.</li>
-                    </ul>
-                </div>
-
-                <div class="navigation">
-                    <button onclick="showPage('home')">← Beranda</button>
-                    <button onclick="showPage('materi2')">Materi Berikutnya →</button>
-                </div>
-            </div>
-        </section>
-
-
-        <!-- MATERI 2: LAN -->
-        <section id="materi2" class="page">
-            <div class="material">
-                <p class="subtitle">ADVENTURE 02</p>
-                <h1>🔌 JARINGAN LAN</h1>
-                <p class="description">
-                    Mengenal jaringan lokal dan media penghubung komputer.
-                </p>
-
-                <div class="content-box">
-                    <h2>Apa Itu LAN?</h2>
-                    <p>
-                        LAN (Local Area Network) adalah jaringan komputer
-                        yang menghubungkan beberapa perangkat dalam area
-                        terbatas, seperti rumah, sekolah, laboratorium,
-                        atau kantor.
-                    </p>
-                </div>
-
-                <div class="content-box">
-                    <h2>Fungsi Jaringan LAN</h2>
-                    <ul>
-                        <li>Berbagi file antar komputer.</li>
-                        <li>Berbagi printer.</li>
-                        <li>Berbagi koneksi internet.</li>
-                        <li>Mempermudah komunikasi antarperangkat.</li>
-                    </ul>
-                </div>
-
-                <div class="content-box">
-                    <h2>Perangkat Jaringan LAN</h2>
-                    <ul>
-                        <li>Router: menghubungkan jaringan yang berbeda.</li>
-                        <li>Switch: menghubungkan beberapa perangkat dalam LAN.</li>
-                        <li>Hub: menghubungkan perangkat dalam jaringan.</li>
-                        <li>NIC: kartu jaringan pada komputer.</li>
-                        <li>Kabel UTP: media penghantar data.</li>
-                    </ul>
-                </div>
-
-                <div class="content-box">
-                    <h2>Jenis Kabel UTP</h2>
-                    <div class="cable">
-                        <h3>1. Straight Through</h3>
-                        <p>
-                            Kabel dengan susunan warna yang sama pada
-                            kedua ujungnya. Umumnya digunakan untuk
-                            menghubungkan komputer ke switch.
-                        </p>
-                    </div>
-
-                    <div class="cable">
-                        <h3>2. Crossover</h3>
-                        <p>
-                            Kabel dengan susunan T568A di satu ujung
-                            dan T568B di ujung lainnya. Digunakan
-                            pada beberapa koneksi langsung antarperangkat.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="content-box">
-                    <h2>Urutan Warna T568B</h2>
-                    <ol>
-                        <li>Putih Orange</li>
-                        <li>Orange</li>
-                        <li>Putih Hijau</li>
-                        <li>Biru</li>
-                        <li>Putih Biru</li>
-                        <li>Hijau</li>
-                        <li>Putih Cokelat</li>
-                        <li>Cokelat</li>
-                    </ol>
-                </div>
-
-                <div class="navigation">
-                    <button onclick="showPage('materi1')">← Sebelumnya</button>
-                    <button onclick="showPage('materi3')">Materi Berikutnya →</button>
-                </div>
-            </div>
-        </section>
-
-
-        <!-- MATERI 3: MIKROTIK -->
-        <section id="materi3" class="page">
-            <div class="material">
-                <p class="subtitle">ADVENTURE 03</p>
-                <h1>📡 MIKROTIK</h1>
-                <p class="description">
-                    Menjelajahi dasar konfigurasi jaringan menggunakan MikroTik.
-                </p>
-
-                <div class="content-box">
-                    <h2>Apa Itu MikroTik?</h2>
-                    <p>
-                        MikroTik adalah perusahaan yang mengembangkan
-                        perangkat jaringan dan sistem operasi RouterOS
-                        untuk mengelola jaringan komputer.
-                    </p>
-                </div>
-
-                <div class="content-box">
-                    <h2>Fungsi MikroTik</h2>
-                    <ul>
-                        <li>Mengatur lalu lintas jaringan.</li>
-                        <li>Membagikan alamat IP.</li>
-                        <li>Mengatur koneksi internet.</li>
-                        <li>Membuat jaringan WiFi.</li>
-                        <li>Mengatur firewall.</li>
-                        <li>Membatasi kecepatan internet.</li>
-                    </ul>
-                </div>
-
-                <div class="content-box">
-                    <h2>Aplikasi WinBox</h2>
-                    <p>
-                        WinBox merupakan aplikasi yang digunakan untuk
-                        mengakses dan mengatur konfigurasi perangkat
-                        MikroTik melalui tampilan grafis.
-                    </p>
-                </div>
-
-                <div class="content-box">
-                    <h2>Istilah Dasar MikroTik</h2>
-
-                    <div class="layer">
-                        <b>IP Address</b>
-                        <p>Alamat identitas perangkat dalam jaringan.</p>
-                    </div>
-
-                    <div class="layer">
-                        <b>DHCP Server</b>
-                        <p>Layanan yang memberikan IP secara otomatis.</p>
-                    </div>
-
-                    <div class="layer">
-                        <b>Gateway</b>
-                        <p>Jalur penghubung menuju jaringan lain.</p>
-                    </div>
-
-                    <div class="layer">
-                        <b>DNS</b>
-                        <p>Menerjemahkan nama domain menjadi alamat IP.</p>
-                    </div>
-
-                    <div class="layer">
-                        <b>Firewall</b>
-                        <p>Mengatur dan menyaring lalu lintas jaringan.</p>
-                    </div>
-
-                    <div class="layer">
-                        <b>Hotspot</b>
-                        <p>Layanan akses jaringan yang dapat menggunakan halaman login.</p>
-                    </div>
-                </div>
-
-                <div class="content-box">
-                    <h2>Kesimpulan</h2>
-                    <p>
-                        MikroTik membantu administrator jaringan
-                        mengatur koneksi, keamanan, dan pembagian
-                        akses internet agar jaringan berjalan
-                        dengan baik.
-                    </p>
-                </div>
-
-                <div class="navigation">
-                    <button onclick="showPage('materi2')">← Sebelumnya</button>
-                    <button onclick="showPage('home')">Kembali ke Beranda</button>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <footer>
-        <p>🌺 TKJ KINGDOM | OCEAN ADVENTURE</p>
-        <p>Learn Today, Explore Tomorrow.</p>
-    </footer>
-
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="script.js"></script>
 </body>
 </html>
